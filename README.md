@@ -15,7 +15,7 @@ Source: the free sample of the *Notion Club — Notion-Style Illustrations* comm
 | `custom` | 1 | regular | 600 × 500 (drawn in-house in the same style) |
 | `wallpapers` | 7 | as supplied (raster inside SVG) | 946 × 2048 phone / 1942 × 1000 call bg |
 
-The pack's full catalogue sheets (incl. the 10 remaining Notion Club and 11 Office Club drawings not
+The pack's full catalogue sheets (incl. the 11 Notion Club and 11 Office Club drawings not
 supplied as separate files) are in [`catalog/`](catalog).
 
 ## Layout
