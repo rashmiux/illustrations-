@@ -10,7 +10,7 @@ Source: the free sample of the *Notion Club — Notion-Style Illustrations* comm
 |---|---|---|---|
 | `icons` | 194 | regular + duotone | 48 × 48 |
 | `ecommerce` | 15 | regular + duotone | 600 × 500 (`buy-domain` 800 × 500) |
-| `notion-club` | 4 | regular | 600 × 500 |
+| `notion-club` | 5 | regular (+ duotone for woman-typing-on-laptop) | 600 × 500 |
 | `office-club` | 4 | regular | 600 × 500 |
 | `custom` | 1 | regular | 600 × 500 (drawn in-house in the same style) |
 | `wallpapers` | 7 | as supplied (raster inside SVG) | 946 × 2048 phone / 1942 × 1000 call bg |

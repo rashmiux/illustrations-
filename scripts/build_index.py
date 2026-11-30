@@ -35,6 +35,7 @@ META = {
     "improve-signup-experience": ("Pencil drawing a loop", "signup onboarding write draw sign signature edit create"),
     "ranking": ("Person holding up a big star", "ranking rating star review award success top winner"),
     "scale-a-process": ("Binders falling like dominoes", "process scale domino effect documents files chain"),
+    "woman-typing-on-laptop": ("Woman with glasses typing on a laptop, chat bubbles and a page flying out (adapted from woman-typing-on-machine)", "laptop computer typing working writing work person woman screen productivity ai workflow focus"),
     # office club
     "growing": ("Man climbing steps carrying a giant pencil", "growth progress career steps improvement climb learning"),
     "lighthouse": ("Lighthouse on a rock shining beams", "guidance vision direction mission strategy help lighthouse"),

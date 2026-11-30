@@ -1,5 +1,5 @@
 {
- "count": 225,
+ "count": 226,
  "items": [
   {
    "name": "girl-at-laptop",
@@ -3885,6 +3885,32 @@
    "size": "600x500",
    "files": {
     "regular": "illustrations/notion-club/regular/scale-a-process.svg"
+   }
+  },
+  {
+   "name": "woman-typing-on-laptop",
+   "set": "notion-club",
+   "kind": "illustration",
+   "description": "Woman with glasses typing on a laptop, chat bubbles and a page flying out (adapted from woman-typing-on-machine)",
+   "tags": [
+    "ai",
+    "computer",
+    "focus",
+    "laptop",
+    "person",
+    "productivity",
+    "screen",
+    "typing",
+    "woman",
+    "work",
+    "workflow",
+    "working",
+    "writing"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/notion-club/regular/woman-typing-on-laptop.svg",
+    "duotone": "illustrations/notion-club/duotone/woman-typing-on-laptop.svg"
    }
   },
   {
