@@ -1,0 +1,4065 @@
+{
+ "count": 224,
+ "items": [
+  {
+   "name": "air-delivery",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Parcel floating on balloons from a building to a map pin",
+   "tags": [
+    "balloons",
+    "delivery",
+    "location",
+    "logistics",
+    "order",
+    "package",
+    "parcel",
+    "shipping",
+    "tracking"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/air-delivery.svg",
+    "duotone": "illustrations/ecommerce/duotone/air-delivery.svg"
+   }
+  },
+  {
+   "name": "analyzing-market-price",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Man taking notes beside a rising bar chart, coins and dollar sign",
+   "tags": [
+    "analysis",
+    "chart",
+    "finance",
+    "growth",
+    "market",
+    "money",
+    "notes",
+    "pricing",
+    "research"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/analyzing-market-price.svg",
+    "duotone": "illustrations/ecommerce/duotone/analyzing-market-price.svg"
+   }
+  },
+  {
+   "name": "buy-domain",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Man carrying a URL bar towards a little storefront",
+   "tags": [
+    "business",
+    "domain",
+    "launch",
+    "online",
+    "shop",
+    "start",
+    "store",
+    "url",
+    "website"
+   ],
+   "size": "800x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/buy-domain.svg",
+    "duotone": "illustrations/ecommerce/duotone/buy-domain.svg"
+   }
+  },
+  {
+   "name": "chat-service-circle",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Email, chat bubbles and a document in a dashed cycle",
+   "tags": [
+    "chat",
+    "communication",
+    "customer",
+    "email",
+    "loop",
+    "messages",
+    "service",
+    "support",
+    "workflow"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/chat-service-circle.svg",
+    "duotone": "illustrations/ecommerce/duotone/chat-service-circle.svg"
+   }
+  },
+  {
+   "name": "contactless-payment-1",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Bearded man holding a card reader next to boxes",
+   "tags": [
+    "buy",
+    "card",
+    "checkout",
+    "contactless",
+    "payment",
+    "pos",
+    "retail"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/contactless-payment-1.svg",
+    "duotone": "illustrations/ecommerce/duotone/contactless-payment-1.svg"
+   }
+  },
+  {
+   "name": "easy-shopping",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Woman on a box shopping on her phone, bags and shirts floating",
+   "tags": [
+    "app",
+    "buy",
+    "cart",
+    "customer",
+    "ecommerce",
+    "mobile",
+    "online",
+    "phone",
+    "shopping"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/easy-shopping.svg",
+    "duotone": "illustrations/ecommerce/duotone/easy-shopping.svg"
+   }
+  },
+  {
+   "name": "gift-card",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Gift card with a bow",
+   "tags": [
+    "card",
+    "gift",
+    "present",
+    "promotion",
+    "reward",
+    "voucher"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/gift-card.svg",
+    "duotone": "illustrations/ecommerce/duotone/gift-card.svg"
+   }
+  },
+  {
+   "name": "improve-conversion-rate",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Oil can dripping onto gears",
+   "tags": [
+    "conversion",
+    "efficiency",
+    "gears",
+    "improve",
+    "maintenance",
+    "optimization",
+    "process"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/improve-conversion-rate.svg",
+    "duotone": "illustrations/ecommerce/duotone/improve-conversion-rate.svg"
+   }
+  },
+  {
+   "name": "launch-project",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Small rocket taking off",
+   "tags": [
+    "launch",
+    "new",
+    "project",
+    "release",
+    "rocket",
+    "ship",
+    "start",
+    "startup"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/launch-project.svg",
+    "duotone": "illustrations/ecommerce/duotone/launch-project.svg"
+   }
+  },
+  {
+   "name": "marketing",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Man with a megaphone announcing products in speech bubbles",
+   "tags": [
+    "advertising",
+    "announcement",
+    "campaign",
+    "marketing",
+    "megaphone",
+    "promotion",
+    "sale"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/marketing.svg",
+    "duotone": "illustrations/ecommerce/duotone/marketing.svg"
+   }
+  },
+  {
+   "name": "newtons-cradle-in-full-stop",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Newton's cradle with coin balls",
+   "tags": [
+    "balance",
+    "chain",
+    "finance",
+    "momentum",
+    "money",
+    "pause",
+    "reaction",
+    "stop"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/newtons-cradle-in-full-stop.svg",
+    "duotone": "illustrations/ecommerce/duotone/newtons-cradle-in-full-stop.svg"
+   }
+  },
+  {
+   "name": "notification",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Ringing bell with a paper plane",
+   "tags": [
+    "alert",
+    "bell",
+    "message",
+    "notification",
+    "reminder",
+    "update"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/notification.svg",
+    "duotone": "illustrations/ecommerce/duotone/notification.svg"
+   }
+  },
+  {
+   "name": "reduce-customer-churn",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Basket with a dashed path",
+   "tags": [
+    "basket",
+    "cart",
+    "churn",
+    "customer",
+    "keep",
+    "loyalty",
+    "retention"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/reduce-customer-churn.svg",
+    "duotone": "illustrations/ecommerce/duotone/reduce-customer-churn.svg"
+   }
+  },
+  {
+   "name": "secured-payment",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Shield with check beside a credit card",
+   "tags": [
+    "card",
+    "checkout",
+    "payment",
+    "protection",
+    "safe",
+    "secure",
+    "security",
+    "trust"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/secured-payment.svg",
+    "duotone": "illustrations/ecommerce/duotone/secured-payment.svg"
+   }
+  },
+  {
+   "name": "willingness-to-pay",
+   "set": "ecommerce",
+   "kind": "illustration",
+   "description": "Hand holding a bouquet of coins",
+   "tags": [
+    "coins",
+    "money",
+    "offer",
+    "pay",
+    "pricing",
+    "value",
+    "willingness"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/ecommerce/regular/willingness-to-pay.svg",
+    "duotone": "illustrations/ecommerce/duotone/willingness-to-pay.svg"
+   }
+  },
+  {
+   "name": "api-brackets",
+   "set": "icons",
+   "kind": "icon",
+   "description": "api brackets",
+   "tags": [
+    "api",
+    "brackets",
+    "code",
+    "developer",
+    "integration"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/api-brackets.svg",
+    "duotone": "illustrations/icons/duotone/api-brackets.svg"
+   },
+   "category": "coding"
+  },
+  {
+   "name": "apostrophe-right",
+   "set": "icons",
+   "kind": "icon",
+   "description": "apostrophe right",
+   "tags": [
+    "apostrophe",
+    "right"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/apostrophe-right.svg",
+    "duotone": "illustrations/icons/duotone/apostrophe-right.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "arrow-down",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow down",
+   "tags": [
+    "arrow",
+    "down"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-down.svg",
+    "duotone": "illustrations/icons/duotone/arrow-down.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-down-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow down circle",
+   "tags": [
+    "arrow",
+    "circle",
+    "down"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-down-circle.svg",
+    "duotone": "illustrations/icons/duotone/arrow-down-circle.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-down-left",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow down left",
+   "tags": [
+    "arrow",
+    "down",
+    "left"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-down-left.svg",
+    "duotone": "illustrations/icons/duotone/arrow-down-left.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-down-left-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow down left circle",
+   "tags": [
+    "arrow",
+    "circle",
+    "down",
+    "left"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-down-left-circle.svg",
+    "duotone": "illustrations/icons/duotone/arrow-down-left-circle.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-down-left-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow down left square",
+   "tags": [
+    "arrow",
+    "down",
+    "left",
+    "square"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-down-left-square.svg",
+    "duotone": "illustrations/icons/duotone/arrow-down-left-square.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-down-right",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow down right",
+   "tags": [
+    "arrow",
+    "down",
+    "right"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-down-right.svg",
+    "duotone": "illustrations/icons/duotone/arrow-down-right.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-down-right-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow down right circle",
+   "tags": [
+    "arrow",
+    "circle",
+    "down",
+    "right"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-down-right-circle.svg",
+    "duotone": "illustrations/icons/duotone/arrow-down-right-circle.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-down-right-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow down right square",
+   "tags": [
+    "arrow",
+    "down",
+    "right",
+    "square"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-down-right-square.svg",
+    "duotone": "illustrations/icons/duotone/arrow-down-right-square.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-down-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow down square",
+   "tags": [
+    "arrow",
+    "down",
+    "square"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-down-square.svg",
+    "duotone": "illustrations/icons/duotone/arrow-down-square.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-left",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow left",
+   "tags": [
+    "arrow",
+    "left"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-left.svg",
+    "duotone": "illustrations/icons/duotone/arrow-left.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-left-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow left circle",
+   "tags": [
+    "arrow",
+    "circle",
+    "left"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-left-circle.svg",
+    "duotone": "illustrations/icons/duotone/arrow-left-circle.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-left-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow left square",
+   "tags": [
+    "arrow",
+    "left",
+    "square"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-left-square.svg",
+    "duotone": "illustrations/icons/duotone/arrow-left-square.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-right",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow right",
+   "tags": [
+    "arrow",
+    "right"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-right.svg",
+    "duotone": "illustrations/icons/duotone/arrow-right.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-right-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow right circle",
+   "tags": [
+    "arrow",
+    "circle",
+    "right"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-right-circle.svg",
+    "duotone": "illustrations/icons/duotone/arrow-right-circle.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-right-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow right square",
+   "tags": [
+    "arrow",
+    "right",
+    "square"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-right-square.svg",
+    "duotone": "illustrations/icons/duotone/arrow-right-square.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-up",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow up",
+   "tags": [
+    "arrow",
+    "up"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-up.svg",
+    "duotone": "illustrations/icons/duotone/arrow-up.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-up-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow up circle",
+   "tags": [
+    "arrow",
+    "circle",
+    "up"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-up-circle.svg",
+    "duotone": "illustrations/icons/duotone/arrow-up-circle.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-up-left",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow up left",
+   "tags": [
+    "arrow",
+    "left",
+    "up"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-up-left.svg",
+    "duotone": "illustrations/icons/duotone/arrow-up-left.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-up-left-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow up left circle",
+   "tags": [
+    "arrow",
+    "circle",
+    "left",
+    "up"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-up-left-circle.svg",
+    "duotone": "illustrations/icons/duotone/arrow-up-left-circle.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-up-left-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow up left square",
+   "tags": [
+    "arrow",
+    "left",
+    "square",
+    "up"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-up-left-square.svg",
+    "duotone": "illustrations/icons/duotone/arrow-up-left-square.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-up-right",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow up right",
+   "tags": [
+    "arrow",
+    "right",
+    "up"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-up-right.svg",
+    "duotone": "illustrations/icons/duotone/arrow-up-right.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-up-right-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow up right circle",
+   "tags": [
+    "arrow",
+    "circle",
+    "right",
+    "up"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-up-right-circle.svg",
+    "duotone": "illustrations/icons/duotone/arrow-up-right-circle.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-up-right-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow up right square",
+   "tags": [
+    "arrow",
+    "right",
+    "square",
+    "up"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-up-right-square.svg",
+    "duotone": "illustrations/icons/duotone/arrow-up-right-square.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "arrow-up-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "arrow up square",
+   "tags": [
+    "arrow",
+    "square",
+    "up"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/arrow-up-square.svg",
+    "duotone": "illustrations/icons/duotone/arrow-up-square.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "avatar-female-1",
+   "set": "icons",
+   "kind": "icon",
+   "description": "avatar female 1",
+   "tags": [
+    "avatar",
+    "face",
+    "female",
+    "person",
+    "profile"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/avatar-female-1.svg",
+    "duotone": "illustrations/icons/duotone/avatar-female-1.svg"
+   },
+   "category": "avatars"
+  },
+  {
+   "name": "avatar-female-5",
+   "set": "icons",
+   "kind": "icon",
+   "description": "avatar female 5",
+   "tags": [
+    "avatar",
+    "face",
+    "female",
+    "person",
+    "profile"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/avatar-female-5.svg",
+    "duotone": "illustrations/icons/duotone/avatar-female-5.svg"
+   },
+   "category": "avatars"
+  },
+  {
+   "name": "avatar-male-2",
+   "set": "icons",
+   "kind": "icon",
+   "description": "avatar male 2",
+   "tags": [
+    "avatar",
+    "face",
+    "male",
+    "person",
+    "profile"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/avatar-male-2.svg",
+    "duotone": "illustrations/icons/duotone/avatar-male-2.svg"
+   },
+   "category": "avatars"
+  },
+  {
+   "name": "avatar-male-4",
+   "set": "icons",
+   "kind": "icon",
+   "description": "avatar male 4",
+   "tags": [
+    "avatar",
+    "face",
+    "male",
+    "person",
+    "profile"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/avatar-male-4.svg",
+    "duotone": "illustrations/icons/duotone/avatar-male-4.svg"
+   },
+   "category": "avatars"
+  },
+  {
+   "name": "avatar-male-8",
+   "set": "icons",
+   "kind": "icon",
+   "description": "avatar male 8",
+   "tags": [
+    "avatar",
+    "face",
+    "male",
+    "person",
+    "profile"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/avatar-male-8.svg",
+    "duotone": "illustrations/icons/duotone/avatar-male-8.svg"
+   },
+   "category": "avatars"
+  },
+  {
+   "name": "award",
+   "set": "icons",
+   "kind": "icon",
+   "description": "award",
+   "tags": [
+    "achievement",
+    "award",
+    "prize"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/award.svg",
+    "duotone": "illustrations/icons/duotone/award.svg"
+   },
+   "category": "sports"
+  },
+  {
+   "name": "bell",
+   "set": "icons",
+   "kind": "icon",
+   "description": "bell",
+   "tags": [
+    "alert",
+    "bell",
+    "notification"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/bell.svg",
+    "duotone": "illustrations/icons/duotone/bell.svg"
+   },
+   "category": "alert"
+  },
+  {
+   "name": "bell-slash",
+   "set": "icons",
+   "kind": "icon",
+   "description": "bell slash",
+   "tags": [
+    "alert",
+    "bell",
+    "disabled",
+    "notification",
+    "off",
+    "slash"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/bell-slash.svg",
+    "duotone": "illustrations/icons/duotone/bell-slash.svg"
+   },
+   "category": "alert"
+  },
+  {
+   "name": "brackets-curly",
+   "set": "icons",
+   "kind": "icon",
+   "description": "brackets curly",
+   "tags": [
+    "brackets",
+    "code",
+    "curly"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/brackets-curly.svg",
+    "duotone": "illustrations/icons/duotone/brackets-curly.svg"
+   },
+   "category": "coding"
+  },
+  {
+   "name": "brackets-left-curly",
+   "set": "icons",
+   "kind": "icon",
+   "description": "brackets left curly",
+   "tags": [
+    "brackets",
+    "code",
+    "curly",
+    "left"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/brackets-left-curly.svg",
+    "duotone": "illustrations/icons/duotone/brackets-left-curly.svg"
+   },
+   "category": "coding"
+  },
+  {
+   "name": "brackets-left-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "brackets left square",
+   "tags": [
+    "brackets",
+    "code",
+    "left",
+    "square"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/brackets-left-square.svg",
+    "duotone": "illustrations/icons/duotone/brackets-left-square.svg"
+   },
+   "category": "coding"
+  },
+  {
+   "name": "brackets-right-curly",
+   "set": "icons",
+   "kind": "icon",
+   "description": "brackets right curly",
+   "tags": [
+    "brackets",
+    "code",
+    "curly",
+    "right"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/brackets-right-curly.svg",
+    "duotone": "illustrations/icons/duotone/brackets-right-curly.svg"
+   },
+   "category": "coding"
+  },
+  {
+   "name": "brackets-right-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "brackets right square",
+   "tags": [
+    "brackets",
+    "code",
+    "right",
+    "square"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/brackets-right-square.svg",
+    "duotone": "illustrations/icons/duotone/brackets-right-square.svg"
+   },
+   "category": "coding"
+  },
+  {
+   "name": "brackets-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "brackets square",
+   "tags": [
+    "brackets",
+    "code",
+    "square"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/brackets-square.svg",
+    "duotone": "illustrations/icons/duotone/brackets-square.svg"
+   },
+   "category": "coding"
+  },
+  {
+   "name": "briefcase",
+   "set": "icons",
+   "kind": "icon",
+   "description": "briefcase",
+   "tags": [
+    "briefcase",
+    "business",
+    "job",
+    "work"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/briefcase.svg",
+    "duotone": "illustrations/icons/duotone/briefcase.svg"
+   },
+   "category": "business"
+  },
+  {
+   "name": "browser",
+   "set": "icons",
+   "kind": "icon",
+   "description": "browser",
+   "tags": [
+    "browser",
+    "web",
+    "website"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/browser.svg",
+    "duotone": "illustrations/icons/duotone/browser.svg"
+   },
+   "category": "coding"
+  },
+  {
+   "name": "butterfly",
+   "set": "icons",
+   "kind": "icon",
+   "description": "butterfly",
+   "tags": [
+    "butterfly",
+    "nature"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/butterfly.svg",
+    "duotone": "illustrations/icons/duotone/butterfly.svg"
+   },
+   "category": "animals"
+  },
+  {
+   "name": "calendar-check-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "calendar check circle",
+   "tags": [
+    "calendar",
+    "check",
+    "circle",
+    "complete",
+    "date",
+    "done",
+    "event",
+    "schedule",
+    "success"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/calendar-check-circle.svg",
+    "duotone": "illustrations/icons/duotone/calendar-check-circle.svg"
+   },
+   "category": "time"
+  },
+  {
+   "name": "calendar-exclamation-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "calendar exclamation circle",
+   "tags": [
+    "calendar",
+    "circle",
+    "date",
+    "error",
+    "event",
+    "exclamation",
+    "schedule",
+    "warning"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/calendar-exclamation-circle.svg",
+    "duotone": "illustrations/icons/duotone/calendar-exclamation-circle.svg"
+   },
+   "category": "time"
+  },
+  {
+   "name": "calendar-minus-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "calendar minus circle",
+   "tags": [
+    "calendar",
+    "circle",
+    "date",
+    "event",
+    "minus",
+    "schedule"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/calendar-minus-circle.svg",
+    "duotone": "illustrations/icons/duotone/calendar-minus-circle.svg"
+   },
+   "category": "time"
+  },
+  {
+   "name": "calendar-plus-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "calendar plus circle",
+   "tags": [
+    "calendar",
+    "circle",
+    "date",
+    "event",
+    "plus",
+    "schedule"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/calendar-plus-circle.svg",
+    "duotone": "illustrations/icons/duotone/calendar-plus-circle.svg"
+   },
+   "category": "time"
+  },
+  {
+   "name": "calendar-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "calendar square",
+   "tags": [
+    "calendar",
+    "date",
+    "event",
+    "schedule",
+    "square"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/calendar-square.svg",
+    "duotone": "illustrations/icons/duotone/calendar-square.svg"
+   },
+   "category": "time"
+  },
+  {
+   "name": "calendar-square-empty",
+   "set": "icons",
+   "kind": "icon",
+   "description": "calendar square empty",
+   "tags": [
+    "calendar",
+    "date",
+    "empty",
+    "event",
+    "schedule",
+    "square"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/calendar-square-empty.svg",
+    "duotone": "illustrations/icons/duotone/calendar-square-empty.svg"
+   },
+   "category": "time"
+  },
+  {
+   "name": "calendar-x-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "calendar x circle",
+   "tags": [
+    "calendar",
+    "cancel",
+    "circle",
+    "close",
+    "date",
+    "event",
+    "schedule",
+    "x"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/calendar-x-circle.svg",
+    "duotone": "illustrations/icons/duotone/calendar-x-circle.svg"
+   },
+   "category": "time"
+  },
+  {
+   "name": "catching-net",
+   "set": "icons",
+   "kind": "icon",
+   "description": "catching net",
+   "tags": [
+    "capture",
+    "catching",
+    "leads",
+    "net"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/catching-net.svg",
+    "duotone": "illustrations/icons/duotone/catching-net.svg"
+   },
+   "category": "sports"
+  },
+  {
+   "name": "catching-net-empty",
+   "set": "icons",
+   "kind": "icon",
+   "description": "catching net empty",
+   "tags": [
+    "capture",
+    "catching",
+    "empty",
+    "leads",
+    "net"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/catching-net-empty.svg",
+    "duotone": "illustrations/icons/duotone/catching-net-empty.svg"
+   },
+   "category": "sports"
+  },
+  {
+   "name": "check",
+   "set": "icons",
+   "kind": "icon",
+   "description": "check",
+   "tags": [
+    "check",
+    "complete",
+    "done",
+    "success"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/check.svg",
+    "duotone": "illustrations/icons/duotone/check.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "check-hand",
+   "set": "icons",
+   "kind": "icon",
+   "description": "check hand",
+   "tags": [
+    "check",
+    "complete",
+    "done",
+    "hand",
+    "success"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/check-hand.svg",
+    "duotone": "illustrations/icons/duotone/check-hand.svg"
+   },
+   "category": "hand"
+  },
+  {
+   "name": "chevron-down-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "chevron down circle",
+   "tags": [
+    "chevron",
+    "circle",
+    "down"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/chevron-down-circle.svg",
+    "duotone": "illustrations/icons/duotone/chevron-down-circle.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "chevron-left-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "chevron left circle",
+   "tags": [
+    "chevron",
+    "circle",
+    "left"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/chevron-left-circle.svg",
+    "duotone": "illustrations/icons/duotone/chevron-left-circle.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "chevron-right-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "chevron right circle",
+   "tags": [
+    "chevron",
+    "circle",
+    "right"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/chevron-right-circle.svg",
+    "duotone": "illustrations/icons/duotone/chevron-right-circle.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "chevron-up-circle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "chevron up circle",
+   "tags": [
+    "chevron",
+    "circle",
+    "up"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/chevron-up-circle.svg",
+    "duotone": "illustrations/icons/duotone/chevron-up-circle.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "clipboard",
+   "set": "icons",
+   "kind": "icon",
+   "description": "clipboard",
+   "tags": [
+    "checklist",
+    "clipboard",
+    "tasks"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/clipboard.svg",
+    "duotone": "illustrations/icons/duotone/clipboard.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "clipboard-bar-chart",
+   "set": "icons",
+   "kind": "icon",
+   "description": "clipboard bar chart",
+   "tags": [
+    "bar",
+    "chart",
+    "checklist",
+    "clipboard",
+    "tasks"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/clipboard-bar-chart.svg",
+    "duotone": "illustrations/icons/duotone/clipboard-bar-chart.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "clipboard-check",
+   "set": "icons",
+   "kind": "icon",
+   "description": "clipboard check",
+   "tags": [
+    "check",
+    "checklist",
+    "clipboard",
+    "complete",
+    "done",
+    "success",
+    "tasks"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/clipboard-check.svg",
+    "duotone": "illustrations/icons/duotone/clipboard-check.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "clipboard-list-check",
+   "set": "icons",
+   "kind": "icon",
+   "description": "clipboard list check",
+   "tags": [
+    "check",
+    "checklist",
+    "clipboard",
+    "complete",
+    "done",
+    "items",
+    "list",
+    "success",
+    "tasks"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/clipboard-list-check.svg",
+    "duotone": "illustrations/icons/duotone/clipboard-list-check.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "code",
+   "set": "icons",
+   "kind": "icon",
+   "description": "code",
+   "tags": [
+    "code",
+    "developer",
+    "programming"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/code.svg",
+    "duotone": "illustrations/icons/duotone/code.svg"
+   },
+   "category": "coding"
+  },
+  {
+   "name": "code-slash",
+   "set": "icons",
+   "kind": "icon",
+   "description": "code slash",
+   "tags": [
+    "code",
+    "developer",
+    "disabled",
+    "off",
+    "programming",
+    "slash"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/code-slash.svg",
+    "duotone": "illustrations/icons/duotone/code-slash.svg"
+   },
+   "category": "coding"
+  },
+  {
+   "name": "code-slash-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "code slash square",
+   "tags": [
+    "code",
+    "developer",
+    "disabled",
+    "off",
+    "programming",
+    "slash",
+    "square"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/code-slash-square.svg",
+    "duotone": "illustrations/icons/duotone/code-slash-square.svg"
+   },
+   "category": "coding"
+  },
+  {
+   "name": "code-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "code square",
+   "tags": [
+    "code",
+    "developer",
+    "programming",
+    "square"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/code-square.svg",
+    "duotone": "illustrations/icons/duotone/code-square.svg"
+   },
+   "category": "coding"
+  },
+  {
+   "name": "collection",
+   "set": "icons",
+   "kind": "icon",
+   "description": "collection",
+   "tags": [
+    "collection"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/collection.svg",
+    "duotone": "illustrations/icons/duotone/collection.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "comment",
+   "set": "icons",
+   "kind": "icon",
+   "description": "comment",
+   "tags": [
+    "chat",
+    "comment",
+    "message"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/comment.svg",
+    "duotone": "illustrations/icons/duotone/comment.svg"
+   },
+   "category": "communication"
+  },
+  {
+   "name": "comment-slash",
+   "set": "icons",
+   "kind": "icon",
+   "description": "comment slash",
+   "tags": [
+    "chat",
+    "comment",
+    "disabled",
+    "message",
+    "off",
+    "slash"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/comment-slash.svg",
+    "duotone": "illustrations/icons/duotone/comment-slash.svg"
+   },
+   "category": "communication"
+  },
+  {
+   "name": "comment-text",
+   "set": "icons",
+   "kind": "icon",
+   "description": "comment text",
+   "tags": [
+    "chat",
+    "comment",
+    "message",
+    "text"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/comment-text.svg",
+    "duotone": "illustrations/icons/duotone/comment-text.svg"
+   },
+   "category": "communication"
+  },
+  {
+   "name": "comment-x",
+   "set": "icons",
+   "kind": "icon",
+   "description": "comment x",
+   "tags": [
+    "cancel",
+    "chat",
+    "close",
+    "comment",
+    "message",
+    "x"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/comment-x.svg",
+    "duotone": "illustrations/icons/duotone/comment-x.svg"
+   },
+   "category": "communication"
+  },
+  {
+   "name": "delete-left",
+   "set": "icons",
+   "kind": "icon",
+   "description": "delete left",
+   "tags": [
+    "delete",
+    "left"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/delete-left.svg",
+    "duotone": "illustrations/icons/duotone/delete-left.svg"
+   },
+   "category": "editing"
+  },
+  {
+   "name": "delete-right",
+   "set": "icons",
+   "kind": "icon",
+   "description": "delete right",
+   "tags": [
+    "delete",
+    "right"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/delete-right.svg",
+    "duotone": "illustrations/icons/duotone/delete-right.svg"
+   },
+   "category": "editing"
+  },
+  {
+   "name": "diagram-cells",
+   "set": "icons",
+   "kind": "icon",
+   "description": "diagram cells",
+   "tags": [
+    "cells",
+    "chart",
+    "diagram",
+    "flow",
+    "structure"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/diagram-cells.svg",
+    "duotone": "illustrations/icons/duotone/diagram-cells.svg"
+   },
+   "category": "charts"
+  },
+  {
+   "name": "diagram-nested",
+   "set": "icons",
+   "kind": "icon",
+   "description": "diagram nested",
+   "tags": [
+    "chart",
+    "diagram",
+    "flow",
+    "nested",
+    "structure"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/diagram-nested.svg",
+    "duotone": "illustrations/icons/duotone/diagram-nested.svg"
+   },
+   "category": "charts"
+  },
+  {
+   "name": "diagram-next",
+   "set": "icons",
+   "kind": "icon",
+   "description": "diagram next",
+   "tags": [
+    "chart",
+    "diagram",
+    "flow",
+    "next",
+    "structure"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/diagram-next.svg",
+    "duotone": "illustrations/icons/duotone/diagram-next.svg"
+   },
+   "category": "charts"
+  },
+  {
+   "name": "diagram-previous",
+   "set": "icons",
+   "kind": "icon",
+   "description": "diagram previous",
+   "tags": [
+    "chart",
+    "diagram",
+    "flow",
+    "previous",
+    "structure"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/diagram-previous.svg",
+    "duotone": "illustrations/icons/duotone/diagram-previous.svg"
+   },
+   "category": "charts"
+  },
+  {
+   "name": "diagram-project",
+   "set": "icons",
+   "kind": "icon",
+   "description": "diagram project",
+   "tags": [
+    "chart",
+    "diagram",
+    "flow",
+    "project",
+    "structure"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/diagram-project.svg",
+    "duotone": "illustrations/icons/duotone/diagram-project.svg"
+   },
+   "category": "charts"
+  },
+  {
+   "name": "diagram-subtask",
+   "set": "icons",
+   "kind": "icon",
+   "description": "diagram subtask",
+   "tags": [
+    "chart",
+    "diagram",
+    "flow",
+    "structure",
+    "subtask"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/diagram-subtask.svg",
+    "duotone": "illustrations/icons/duotone/diagram-subtask.svg"
+   },
+   "category": "charts"
+  },
+  {
+   "name": "diagram-successor",
+   "set": "icons",
+   "kind": "icon",
+   "description": "diagram successor",
+   "tags": [
+    "chart",
+    "diagram",
+    "flow",
+    "structure",
+    "successor"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/diagram-successor.svg",
+    "duotone": "illustrations/icons/duotone/diagram-successor.svg"
+   },
+   "category": "charts"
+  },
+  {
+   "name": "divide",
+   "set": "icons",
+   "kind": "icon",
+   "description": "divide",
+   "tags": [
+    "divide"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/divide.svg",
+    "duotone": "illustrations/icons/duotone/divide.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "dog",
+   "set": "icons",
+   "kind": "icon",
+   "description": "dog",
+   "tags": [
+    "animal",
+    "dog",
+    "pet"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/dog.svg",
+    "duotone": "illustrations/icons/duotone/dog.svg"
+   },
+   "category": "animals"
+  },
+  {
+   "name": "dolly",
+   "set": "icons",
+   "kind": "icon",
+   "description": "dolly",
+   "tags": [
+    "delivery",
+    "dolly",
+    "moving"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/dolly.svg",
+    "duotone": "illustrations/icons/duotone/dolly.svg"
+   },
+   "category": "shopping"
+  },
+  {
+   "name": "double-check",
+   "set": "icons",
+   "kind": "icon",
+   "description": "double check",
+   "tags": [
+    "check",
+    "complete",
+    "done",
+    "double",
+    "success"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/double-check.svg",
+    "duotone": "illustrations/icons/duotone/double-check.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "doughnut-chart",
+   "set": "icons",
+   "kind": "icon",
+   "description": "doughnut chart",
+   "tags": [
+    "chart",
+    "doughnut",
+    "pie"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/doughnut-chart.svg",
+    "duotone": "illustrations/icons/duotone/doughnut-chart.svg"
+   },
+   "category": "charts"
+  },
+  {
+   "name": "dragging-with-finger",
+   "set": "icons",
+   "kind": "icon",
+   "description": "dragging with finger",
+   "tags": [
+    "drag",
+    "dragging",
+    "finger",
+    "gesture",
+    "with"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/dragging-with-finger.svg",
+    "duotone": "illustrations/icons/duotone/dragging-with-finger.svg"
+   },
+   "category": "hand"
+  },
+  {
+   "name": "ellipsis",
+   "set": "icons",
+   "kind": "icon",
+   "description": "ellipsis",
+   "tags": [
+    "ellipsis"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/ellipsis.svg",
+    "duotone": "illustrations/icons/duotone/ellipsis.svg"
+   },
+   "category": "menu"
+  },
+  {
+   "name": "ellipsis-fill",
+   "set": "icons",
+   "kind": "icon",
+   "description": "ellipsis fill",
+   "tags": [
+    "ellipsis",
+    "fill"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/ellipsis-fill.svg",
+    "duotone": "illustrations/icons/duotone/ellipsis-fill.svg"
+   },
+   "category": "menu"
+  },
+  {
+   "name": "exclamation",
+   "set": "icons",
+   "kind": "icon",
+   "description": "exclamation",
+   "tags": [
+    "error",
+    "exclamation",
+    "warning"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/exclamation.svg",
+    "duotone": "illustrations/icons/duotone/exclamation.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "exclamation-diamond",
+   "set": "icons",
+   "kind": "icon",
+   "description": "exclamation diamond",
+   "tags": [
+    "diamond",
+    "error",
+    "exclamation",
+    "warning"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/exclamation-diamond.svg",
+    "duotone": "illustrations/icons/duotone/exclamation-diamond.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "exclamation-triangle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "exclamation triangle",
+   "tags": [
+    "error",
+    "exclamation",
+    "triangle",
+    "warning"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/exclamation-triangle.svg",
+    "duotone": "illustrations/icons/duotone/exclamation-triangle.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "file",
+   "set": "icons",
+   "kind": "icon",
+   "description": "file",
+   "tags": [
+    "document",
+    "file"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/file.svg",
+    "duotone": "illustrations/icons/duotone/file.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "file-text",
+   "set": "icons",
+   "kind": "icon",
+   "description": "file text",
+   "tags": [
+    "document",
+    "file",
+    "text"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/file-text.svg",
+    "duotone": "illustrations/icons/duotone/file-text.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "file-upload",
+   "set": "icons",
+   "kind": "icon",
+   "description": "file upload",
+   "tags": [
+    "document",
+    "file",
+    "upload"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/file-upload.svg",
+    "duotone": "illustrations/icons/duotone/file-upload.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "file-user",
+   "set": "icons",
+   "kind": "icon",
+   "description": "file user",
+   "tags": [
+    "account",
+    "document",
+    "file",
+    "person",
+    "profile",
+    "user"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/file-user.svg",
+    "duotone": "illustrations/icons/duotone/file-user.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "fingerprint-id",
+   "set": "icons",
+   "kind": "icon",
+   "description": "fingerprint id",
+   "tags": [
+    "fingerprint",
+    "id",
+    "identity",
+    "security"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/fingerprint-id.svg",
+    "duotone": "illustrations/icons/duotone/fingerprint-id.svg"
+   },
+   "category": "hand"
+  },
+  {
+   "name": "folder",
+   "set": "icons",
+   "kind": "icon",
+   "description": "folder",
+   "tags": [
+    "directory",
+    "files",
+    "folder"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/folder.svg",
+    "duotone": "illustrations/icons/duotone/folder.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "folder-slash",
+   "set": "icons",
+   "kind": "icon",
+   "description": "folder slash",
+   "tags": [
+    "directory",
+    "disabled",
+    "files",
+    "folder",
+    "off",
+    "slash"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/folder-slash.svg",
+    "duotone": "illustrations/icons/duotone/folder-slash.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "folder-user",
+   "set": "icons",
+   "kind": "icon",
+   "description": "folder user",
+   "tags": [
+    "account",
+    "directory",
+    "files",
+    "folder",
+    "person",
+    "profile",
+    "user"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/folder-user.svg",
+    "duotone": "illustrations/icons/duotone/folder-user.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "folder-x",
+   "set": "icons",
+   "kind": "icon",
+   "description": "folder x",
+   "tags": [
+    "cancel",
+    "close",
+    "directory",
+    "files",
+    "folder",
+    "x"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/folder-x.svg",
+    "duotone": "illustrations/icons/duotone/folder-x.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "folders",
+   "set": "icons",
+   "kind": "icon",
+   "description": "folders",
+   "tags": [
+    "folders"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/folders.svg",
+    "duotone": "illustrations/icons/duotone/folders.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "full-page",
+   "set": "icons",
+   "kind": "icon",
+   "description": "full page",
+   "tags": [
+    "full",
+    "page"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/full-page.svg",
+    "duotone": "illustrations/icons/duotone/full-page.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "gauge",
+   "set": "icons",
+   "kind": "icon",
+   "description": "gauge",
+   "tags": [
+    "gauge",
+    "meter",
+    "performance",
+    "speed"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/gauge.svg",
+    "duotone": "illustrations/icons/duotone/gauge.svg"
+   },
+   "category": "automotive"
+  },
+  {
+   "name": "grip",
+   "set": "icons",
+   "kind": "icon",
+   "description": "grip",
+   "tags": [
+    "drag",
+    "grip",
+    "handle"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/grip.svg",
+    "duotone": "illustrations/icons/duotone/grip.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "grip-vertical",
+   "set": "icons",
+   "kind": "icon",
+   "description": "grip vertical",
+   "tags": [
+    "drag",
+    "grip",
+    "handle",
+    "vertical"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/grip-vertical.svg",
+    "duotone": "illustrations/icons/duotone/grip-vertical.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "guides-2",
+   "set": "icons",
+   "kind": "icon",
+   "description": "guides 2",
+   "tags": [
+    "guide",
+    "guides"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/guides-2.svg",
+    "duotone": "illustrations/icons/duotone/guides-2.svg"
+   },
+   "category": "business"
+  },
+  {
+   "name": "hand-stop",
+   "set": "icons",
+   "kind": "icon",
+   "description": "hand stop",
+   "tags": [
+    "hand",
+    "stop"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/hand-stop.svg",
+    "duotone": "illustrations/icons/duotone/hand-stop.svg"
+   },
+   "category": "hand"
+  },
+  {
+   "name": "house",
+   "set": "icons",
+   "kind": "icon",
+   "description": "house",
+   "tags": [
+    "home",
+    "house"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/house.svg",
+    "duotone": "illustrations/icons/duotone/house.svg"
+   },
+   "category": "buildings"
+  },
+  {
+   "name": "house-laptop",
+   "set": "icons",
+   "kind": "icon",
+   "description": "house laptop",
+   "tags": [
+    "home",
+    "house",
+    "laptop"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/house-laptop.svg",
+    "duotone": "illustrations/icons/duotone/house-laptop.svg"
+   },
+   "category": "buildings"
+  },
+  {
+   "name": "inbox",
+   "set": "icons",
+   "kind": "icon",
+   "description": "inbox",
+   "tags": [
+    "email",
+    "inbox",
+    "mail"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/inbox.svg",
+    "duotone": "illustrations/icons/duotone/inbox.svg"
+   },
+   "category": "communication"
+  },
+  {
+   "name": "inbox-full",
+   "set": "icons",
+   "kind": "icon",
+   "description": "inbox full",
+   "tags": [
+    "email",
+    "full",
+    "inbox",
+    "mail"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/inbox-full.svg",
+    "duotone": "illustrations/icons/duotone/inbox-full.svg"
+   },
+   "category": "communication"
+  },
+  {
+   "name": "inboxes",
+   "set": "icons",
+   "kind": "icon",
+   "description": "inboxes",
+   "tags": [
+    "email",
+    "inboxes",
+    "mail"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/inboxes.svg",
+    "duotone": "illustrations/icons/duotone/inboxes.svg"
+   },
+   "category": "communication"
+  },
+  {
+   "name": "infinity",
+   "set": "icons",
+   "kind": "icon",
+   "description": "infinity",
+   "tags": [
+    "infinity",
+    "loop",
+    "unlimited"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/infinity.svg",
+    "duotone": "illustrations/icons/duotone/infinity.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "info",
+   "set": "icons",
+   "kind": "icon",
+   "description": "info",
+   "tags": [
+    "help",
+    "info",
+    "information"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/info.svg",
+    "duotone": "illustrations/icons/duotone/info.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "kanban",
+   "set": "icons",
+   "kind": "icon",
+   "description": "kanban",
+   "tags": [
+    "board",
+    "kanban",
+    "tasks"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/kanban.svg",
+    "duotone": "illustrations/icons/duotone/kanban.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "laptop-fill",
+   "set": "icons",
+   "kind": "icon",
+   "description": "laptop fill",
+   "tags": [
+    "fill",
+    "laptop"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/laptop-fill.svg",
+    "duotone": "illustrations/icons/duotone/laptop-fill.svg"
+   },
+   "category": "devices"
+  },
+  {
+   "name": "laptop-mobile",
+   "set": "icons",
+   "kind": "icon",
+   "description": "laptop mobile",
+   "tags": [
+    "laptop",
+    "mobile"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/laptop-mobile.svg",
+    "duotone": "illustrations/icons/duotone/laptop-mobile.svg"
+   },
+   "category": "devices"
+  },
+  {
+   "name": "layout-column",
+   "set": "icons",
+   "kind": "icon",
+   "description": "layout column",
+   "tags": [
+    "column",
+    "layout",
+    "page",
+    "structure"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/layout-column.svg",
+    "duotone": "illustrations/icons/duotone/layout-column.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "layout-wtf",
+   "set": "icons",
+   "kind": "icon",
+   "description": "layout wtf",
+   "tags": [
+    "layout",
+    "page",
+    "structure",
+    "wtf"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/layout-wtf.svg",
+    "duotone": "illustrations/icons/duotone/layout-wtf.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "link",
+   "set": "icons",
+   "kind": "icon",
+   "description": "link",
+   "tags": [
+    "chain",
+    "link",
+    "url"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/link.svg",
+    "duotone": "illustrations/icons/duotone/link.svg"
+   },
+   "category": "editing"
+  },
+  {
+   "name": "link-simple",
+   "set": "icons",
+   "kind": "icon",
+   "description": "link simple",
+   "tags": [
+    "chain",
+    "link",
+    "simple",
+    "url"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/link-simple.svg",
+    "duotone": "illustrations/icons/duotone/link-simple.svg"
+   },
+   "category": "editing"
+  },
+  {
+   "name": "list",
+   "set": "icons",
+   "kind": "icon",
+   "description": "list",
+   "tags": [
+    "items",
+    "list",
+    "tasks"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/list.svg",
+    "duotone": "illustrations/icons/duotone/list.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "list-check",
+   "set": "icons",
+   "kind": "icon",
+   "description": "list check",
+   "tags": [
+    "check",
+    "complete",
+    "done",
+    "items",
+    "list",
+    "success",
+    "tasks"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/list-check.svg",
+    "duotone": "illustrations/icons/duotone/list-check.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "list-check-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "list check square",
+   "tags": [
+    "check",
+    "complete",
+    "done",
+    "items",
+    "list",
+    "square",
+    "success",
+    "tasks"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/list-check-square.svg",
+    "duotone": "illustrations/icons/duotone/list-check-square.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "list-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "list square",
+   "tags": [
+    "items",
+    "list",
+    "square",
+    "tasks"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/list-square.svg",
+    "duotone": "illustrations/icons/duotone/list-square.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "list-task",
+   "set": "icons",
+   "kind": "icon",
+   "description": "list task",
+   "tags": [
+    "items",
+    "list",
+    "task",
+    "tasks"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/list-task.svg",
+    "duotone": "illustrations/icons/duotone/list-task.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "list-task-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "list task square",
+   "tags": [
+    "items",
+    "list",
+    "square",
+    "task",
+    "tasks"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/list-task-square.svg",
+    "duotone": "illustrations/icons/duotone/list-task-square.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "list-ul",
+   "set": "icons",
+   "kind": "icon",
+   "description": "list ul",
+   "tags": [
+    "items",
+    "list",
+    "tasks",
+    "ul"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/list-ul.svg",
+    "duotone": "illustrations/icons/duotone/list-ul.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "list-ul-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "list ul square",
+   "tags": [
+    "items",
+    "list",
+    "square",
+    "tasks",
+    "ul"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/list-ul-square.svg",
+    "duotone": "illustrations/icons/duotone/list-ul-square.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "medal",
+   "set": "icons",
+   "kind": "icon",
+   "description": "medal",
+   "tags": [
+    "achievement",
+    "medal",
+    "prize"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/medal.svg",
+    "duotone": "illustrations/icons/duotone/medal.svg"
+   },
+   "category": "sports"
+  },
+  {
+   "name": "microphone",
+   "set": "icons",
+   "kind": "icon",
+   "description": "microphone",
+   "tags": [
+    "audio",
+    "microphone",
+    "record",
+    "voice"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/microphone.svg",
+    "duotone": "illustrations/icons/duotone/microphone.svg"
+   },
+   "category": "devices"
+  },
+  {
+   "name": "microphone-slash",
+   "set": "icons",
+   "kind": "icon",
+   "description": "microphone slash",
+   "tags": [
+    "audio",
+    "disabled",
+    "microphone",
+    "off",
+    "record",
+    "slash",
+    "voice"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/microphone-slash.svg",
+    "duotone": "illustrations/icons/duotone/microphone-slash.svg"
+   },
+   "category": "devices"
+  },
+  {
+   "name": "minus",
+   "set": "icons",
+   "kind": "icon",
+   "description": "minus",
+   "tags": [
+    "minus"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/minus.svg",
+    "duotone": "illustrations/icons/duotone/minus.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "node-minus",
+   "set": "icons",
+   "kind": "icon",
+   "description": "node minus",
+   "tags": [
+    "minus",
+    "node"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/node-minus.svg",
+    "duotone": "illustrations/icons/duotone/node-minus.svg"
+   },
+   "category": "charts"
+  },
+  {
+   "name": "node-plus",
+   "set": "icons",
+   "kind": "icon",
+   "description": "node plus",
+   "tags": [
+    "node",
+    "plus"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/node-plus.svg",
+    "duotone": "illustrations/icons/duotone/node-plus.svg"
+   },
+   "category": "charts"
+  },
+  {
+   "name": "ok",
+   "set": "icons",
+   "kind": "icon",
+   "description": "ok",
+   "tags": [
+    "approve",
+    "ok",
+    "thumbs"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/ok.svg",
+    "duotone": "illustrations/icons/duotone/ok.svg"
+   },
+   "category": "hand"
+  },
+  {
+   "name": "paper-plane",
+   "set": "icons",
+   "kind": "icon",
+   "description": "paper plane",
+   "tags": [
+    "paper",
+    "plane",
+    "send"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/paper-plane.svg",
+    "duotone": "illustrations/icons/duotone/paper-plane.svg"
+   },
+   "category": "transportation"
+  },
+  {
+   "name": "pen-line",
+   "set": "icons",
+   "kind": "icon",
+   "description": "pen line",
+   "tags": [
+    "edit",
+    "line",
+    "pen",
+    "write"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/pen-line.svg",
+    "duotone": "illustrations/icons/duotone/pen-line.svg"
+   },
+   "category": "editing"
+  },
+  {
+   "name": "pencil",
+   "set": "icons",
+   "kind": "icon",
+   "description": "pencil",
+   "tags": [
+    "edit",
+    "pencil",
+    "write"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/pencil.svg",
+    "duotone": "illustrations/icons/duotone/pencil.svg"
+   },
+   "category": "editing"
+  },
+  {
+   "name": "percent",
+   "set": "icons",
+   "kind": "icon",
+   "description": "percent",
+   "tags": [
+    "discount",
+    "percent",
+    "sale"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/percent.svg",
+    "duotone": "illustrations/icons/duotone/percent.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "percentage-hand",
+   "set": "icons",
+   "kind": "icon",
+   "description": "percentage hand",
+   "tags": [
+    "commission",
+    "discount",
+    "hand",
+    "percentage"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/percentage-hand.svg",
+    "duotone": "illustrations/icons/duotone/percentage-hand.svg"
+   },
+   "category": "hand"
+  },
+  {
+   "name": "picking-fruit",
+   "set": "icons",
+   "kind": "icon",
+   "description": "picking fruit",
+   "tags": [
+    "fruit",
+    "harvest",
+    "picking"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/picking-fruit.svg",
+    "duotone": "illustrations/icons/duotone/picking-fruit.svg"
+   },
+   "category": "hand"
+  },
+  {
+   "name": "plus",
+   "set": "icons",
+   "kind": "icon",
+   "description": "plus",
+   "tags": [
+    "plus"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/plus.svg",
+    "duotone": "illustrations/icons/duotone/plus.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "power-off",
+   "set": "icons",
+   "kind": "icon",
+   "description": "power off",
+   "tags": [
+    "off",
+    "power",
+    "shutdown"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/power-off.svg",
+    "duotone": "illustrations/icons/duotone/power-off.svg"
+   },
+   "category": "devices"
+  },
+  {
+   "name": "pressing-button",
+   "set": "icons",
+   "kind": "icon",
+   "description": "pressing button",
+   "tags": [
+    "button",
+    "click",
+    "pressing",
+    "tap"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/pressing-button.svg",
+    "duotone": "illustrations/icons/duotone/pressing-button.svg"
+   },
+   "category": "hand"
+  },
+  {
+   "name": "print",
+   "set": "icons",
+   "kind": "icon",
+   "description": "print",
+   "tags": [
+    "print",
+    "printer"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/print.svg",
+    "duotone": "illustrations/icons/duotone/print.svg"
+   },
+   "category": "devices"
+  },
+  {
+   "name": "question",
+   "set": "icons",
+   "kind": "icon",
+   "description": "question",
+   "tags": [
+    "faq",
+    "help",
+    "question"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/question.svg",
+    "duotone": "illustrations/icons/duotone/question.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "quotes",
+   "set": "icons",
+   "kind": "icon",
+   "description": "quotes",
+   "tags": [
+    "quote",
+    "quotes",
+    "testimonial"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/quotes.svg",
+    "duotone": "illustrations/icons/duotone/quotes.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "ranking",
+   "set": "icons",
+   "kind": "icon",
+   "description": "Person holding up a big star",
+   "tags": [
+    "award",
+    "leaderboard",
+    "ranking",
+    "rating",
+    "review",
+    "star",
+    "success",
+    "top",
+    "winner"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/ranking.svg",
+    "duotone": "illustrations/icons/duotone/ranking.svg"
+   },
+   "category": "sports"
+  },
+  {
+   "name": "ranking-star",
+   "set": "icons",
+   "kind": "icon",
+   "description": "ranking star",
+   "tags": [
+    "leaderboard",
+    "ranking",
+    "star"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/ranking-star.svg",
+    "duotone": "illustrations/icons/duotone/ranking-star.svg"
+   },
+   "category": "sports"
+  },
+  {
+   "name": "recording",
+   "set": "icons",
+   "kind": "icon",
+   "description": "recording",
+   "tags": [
+    "recording"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/recording.svg",
+    "duotone": "illustrations/icons/duotone/recording.svg"
+   },
+   "category": "hand"
+  },
+  {
+   "name": "recycle",
+   "set": "icons",
+   "kind": "icon",
+   "description": "recycle",
+   "tags": [
+    "recycle",
+    "reuse"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/recycle.svg",
+    "duotone": "illustrations/icons/duotone/recycle.svg"
+   },
+   "category": "editing"
+  },
+  {
+   "name": "reference",
+   "set": "icons",
+   "kind": "icon",
+   "description": "reference",
+   "tags": [
+    "reference"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/reference.svg",
+    "duotone": "illustrations/icons/duotone/reference.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "rocket",
+   "set": "icons",
+   "kind": "icon",
+   "description": "rocket",
+   "tags": [
+    "launch",
+    "rocket",
+    "startup"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/rocket.svg",
+    "duotone": "illustrations/icons/duotone/rocket.svg"
+   },
+   "category": "transportation"
+  },
+  {
+   "name": "scale-stars",
+   "set": "icons",
+   "kind": "icon",
+   "description": "scale stars",
+   "tags": [
+    "scale",
+    "stars"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/scale-stars.svg",
+    "duotone": "illustrations/icons/duotone/scale-stars.svg"
+   },
+   "category": "business"
+  },
+  {
+   "name": "scissors",
+   "set": "icons",
+   "kind": "icon",
+   "description": "scissors",
+   "tags": [
+    "cut",
+    "scissors"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/scissors.svg",
+    "duotone": "illustrations/icons/duotone/scissors.svg"
+   },
+   "category": "editing"
+  },
+  {
+   "name": "server",
+   "set": "icons",
+   "kind": "icon",
+   "description": "server",
+   "tags": [
+    "backend",
+    "hosting",
+    "server"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/server.svg",
+    "duotone": "illustrations/icons/duotone/server.svg"
+   },
+   "category": "devices"
+  },
+  {
+   "name": "share",
+   "set": "icons",
+   "kind": "icon",
+   "description": "share",
+   "tags": [
+    "forward",
+    "send",
+    "share"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/share.svg",
+    "duotone": "illustrations/icons/duotone/share.svg"
+   },
+   "category": "arrows"
+  },
+  {
+   "name": "shopping-cart",
+   "set": "icons",
+   "kind": "icon",
+   "description": "shopping cart",
+   "tags": [
+    "cart",
+    "ecommerce",
+    "shopping"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/shopping-cart.svg",
+    "duotone": "illustrations/icons/duotone/shopping-cart.svg"
+   },
+   "category": "shopping"
+  },
+  {
+   "name": "shopping-cart-fast",
+   "set": "icons",
+   "kind": "icon",
+   "description": "shopping cart fast",
+   "tags": [
+    "cart",
+    "ecommerce",
+    "fast",
+    "shopping"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/shopping-cart-fast.svg",
+    "duotone": "illustrations/icons/duotone/shopping-cart-fast.svg"
+   },
+   "category": "shopping"
+  },
+  {
+   "name": "side-peek",
+   "set": "icons",
+   "kind": "icon",
+   "description": "side peek",
+   "tags": [
+    "panel",
+    "peek",
+    "preview",
+    "side"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/side-peek.svg",
+    "duotone": "illustrations/icons/duotone/side-peek.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "side-peek-center",
+   "set": "icons",
+   "kind": "icon",
+   "description": "side peek center",
+   "tags": [
+    "center",
+    "panel",
+    "peek",
+    "preview",
+    "side"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/side-peek-center.svg",
+    "duotone": "illustrations/icons/duotone/side-peek-center.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "side-peek-right",
+   "set": "icons",
+   "kind": "icon",
+   "description": "side peek right",
+   "tags": [
+    "panel",
+    "peek",
+    "preview",
+    "right",
+    "side"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/side-peek-right.svg",
+    "duotone": "illustrations/icons/duotone/side-peek-right.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "sidebar",
+   "set": "icons",
+   "kind": "icon",
+   "description": "sidebar",
+   "tags": [
+    "layout",
+    "panel",
+    "sidebar"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/sidebar.svg",
+    "duotone": "illustrations/icons/duotone/sidebar.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "sidebar-text",
+   "set": "icons",
+   "kind": "icon",
+   "description": "sidebar text",
+   "tags": [
+    "layout",
+    "panel",
+    "sidebar",
+    "text"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/sidebar-text.svg",
+    "duotone": "illustrations/icons/duotone/sidebar-text.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "sidebar-text-right",
+   "set": "icons",
+   "kind": "icon",
+   "description": "sidebar text right",
+   "tags": [
+    "layout",
+    "panel",
+    "right",
+    "sidebar",
+    "text"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/sidebar-text-right.svg",
+    "duotone": "illustrations/icons/duotone/sidebar-text-right.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "square-poll",
+   "set": "icons",
+   "kind": "icon",
+   "description": "square poll",
+   "tags": [
+    "chart",
+    "poll",
+    "square",
+    "survey",
+    "vote"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/square-poll.svg",
+    "duotone": "illustrations/icons/duotone/square-poll.svg"
+   },
+   "category": "charts"
+  },
+  {
+   "name": "square-poll-vertical",
+   "set": "icons",
+   "kind": "icon",
+   "description": "square poll vertical",
+   "tags": [
+    "chart",
+    "poll",
+    "square",
+    "survey",
+    "vertical",
+    "vote"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/square-poll-vertical.svg",
+    "duotone": "illustrations/icons/duotone/square-poll-vertical.svg"
+   },
+   "category": "charts"
+  },
+  {
+   "name": "sticker",
+   "set": "icons",
+   "kind": "icon",
+   "description": "sticker",
+   "tags": [
+    "label",
+    "sticker"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/sticker.svg",
+    "duotone": "illustrations/icons/duotone/sticker.svg"
+   },
+   "category": "files"
+  },
+  {
+   "name": "table",
+   "set": "icons",
+   "kind": "icon",
+   "description": "table",
+   "tags": [
+    "database",
+    "grid",
+    "spreadsheet",
+    "table"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/table.svg",
+    "duotone": "illustrations/icons/duotone/table.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "table-cells",
+   "set": "icons",
+   "kind": "icon",
+   "description": "table cells",
+   "tags": [
+    "cells",
+    "database",
+    "grid",
+    "spreadsheet",
+    "table"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/table-cells.svg",
+    "duotone": "illustrations/icons/duotone/table-cells.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "table-cells-large",
+   "set": "icons",
+   "kind": "icon",
+   "description": "table cells large",
+   "tags": [
+    "cells",
+    "database",
+    "grid",
+    "large",
+    "spreadsheet",
+    "table"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/table-cells-large.svg",
+    "duotone": "illustrations/icons/duotone/table-cells-large.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "table-columns",
+   "set": "icons",
+   "kind": "icon",
+   "description": "table columns",
+   "tags": [
+    "columns",
+    "database",
+    "grid",
+    "spreadsheet",
+    "table"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/table-columns.svg",
+    "duotone": "illustrations/icons/duotone/table-columns.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "table-layout",
+   "set": "icons",
+   "kind": "icon",
+   "description": "table layout",
+   "tags": [
+    "database",
+    "grid",
+    "layout",
+    "page",
+    "spreadsheet",
+    "structure",
+    "table"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/table-layout.svg",
+    "duotone": "illustrations/icons/duotone/table-layout.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "table-list",
+   "set": "icons",
+   "kind": "icon",
+   "description": "table list",
+   "tags": [
+    "database",
+    "grid",
+    "items",
+    "list",
+    "spreadsheet",
+    "table",
+    "tasks"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/table-list.svg",
+    "duotone": "illustrations/icons/duotone/table-list.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "table-rows",
+   "set": "icons",
+   "kind": "icon",
+   "description": "table rows",
+   "tags": [
+    "database",
+    "grid",
+    "rows",
+    "spreadsheet",
+    "table"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/table-rows.svg",
+    "duotone": "illustrations/icons/duotone/table-rows.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "table-tree",
+   "set": "icons",
+   "kind": "icon",
+   "description": "table tree",
+   "tags": [
+    "database",
+    "grid",
+    "spreadsheet",
+    "table",
+    "tree"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/table-tree.svg",
+    "duotone": "illustrations/icons/duotone/table-tree.svg"
+   },
+   "category": "text-formatting"
+  },
+  {
+   "name": "text-sidebar",
+   "set": "icons",
+   "kind": "icon",
+   "description": "text sidebar",
+   "tags": [
+    "layout",
+    "panel",
+    "sidebar",
+    "text"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/text-sidebar.svg",
+    "duotone": "illustrations/icons/duotone/text-sidebar.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "text-sidebar-right",
+   "set": "icons",
+   "kind": "icon",
+   "description": "text sidebar right",
+   "tags": [
+    "layout",
+    "panel",
+    "right",
+    "sidebar",
+    "text"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/text-sidebar-right.svg",
+    "duotone": "illustrations/icons/duotone/text-sidebar-right.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "text-window",
+   "set": "icons",
+   "kind": "icon",
+   "description": "text window",
+   "tags": [
+    "text",
+    "window"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/text-window.svg",
+    "duotone": "illustrations/icons/duotone/text-window.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "text-window-right",
+   "set": "icons",
+   "kind": "icon",
+   "description": "text window right",
+   "tags": [
+    "right",
+    "text",
+    "window"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/text-window-right.svg",
+    "duotone": "illustrations/icons/duotone/text-window-right.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "three-columns",
+   "set": "icons",
+   "kind": "icon",
+   "description": "three columns",
+   "tags": [
+    "columns",
+    "three"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/three-columns.svg",
+    "duotone": "illustrations/icons/duotone/three-columns.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "timeline",
+   "set": "icons",
+   "kind": "icon",
+   "description": "timeline",
+   "tags": [
+    "roadmap",
+    "schedule",
+    "timeline"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/timeline.svg",
+    "duotone": "illustrations/icons/duotone/timeline.svg"
+   },
+   "category": "layout"
+  },
+  {
+   "name": "truck-location",
+   "set": "icons",
+   "kind": "icon",
+   "description": "truck location",
+   "tags": [
+    "delivery",
+    "location",
+    "shipping",
+    "truck"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/truck-location.svg",
+    "duotone": "illustrations/icons/duotone/truck-location.svg"
+   },
+   "category": "transportation"
+  },
+  {
+   "name": "truck-point",
+   "set": "icons",
+   "kind": "icon",
+   "description": "truck point",
+   "tags": [
+    "delivery",
+    "point",
+    "shipping",
+    "truck"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/truck-point.svg",
+    "duotone": "illustrations/icons/duotone/truck-point.svg"
+   },
+   "category": "transportation"
+  },
+  {
+   "name": "truck-return",
+   "set": "icons",
+   "kind": "icon",
+   "description": "truck return",
+   "tags": [
+    "delivery",
+    "return",
+    "shipping",
+    "truck"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/truck-return.svg",
+    "duotone": "illustrations/icons/duotone/truck-return.svg"
+   },
+   "category": "transportation"
+  },
+  {
+   "name": "user",
+   "set": "icons",
+   "kind": "icon",
+   "description": "user",
+   "tags": [
+    "account",
+    "person",
+    "profile",
+    "user"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/user.svg",
+    "duotone": "illustrations/icons/duotone/user.svg"
+   },
+   "category": "people"
+  },
+  {
+   "name": "user-slash",
+   "set": "icons",
+   "kind": "icon",
+   "description": "user slash",
+   "tags": [
+    "account",
+    "disabled",
+    "off",
+    "person",
+    "profile",
+    "slash",
+    "user"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/user-slash.svg",
+    "duotone": "illustrations/icons/duotone/user-slash.svg"
+   },
+   "category": "people"
+  },
+  {
+   "name": "user-square",
+   "set": "icons",
+   "kind": "icon",
+   "description": "user square",
+   "tags": [
+    "account",
+    "person",
+    "profile",
+    "square",
+    "user"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/user-square.svg",
+    "duotone": "illustrations/icons/duotone/user-square.svg"
+   },
+   "category": "people"
+  },
+  {
+   "name": "users",
+   "set": "icons",
+   "kind": "icon",
+   "description": "users",
+   "tags": [
+    "group",
+    "people",
+    "team",
+    "users"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/users.svg",
+    "duotone": "illustrations/icons/duotone/users.svg"
+   },
+   "category": "people"
+  },
+  {
+   "name": "users-slash",
+   "set": "icons",
+   "kind": "icon",
+   "description": "users slash",
+   "tags": [
+    "disabled",
+    "group",
+    "off",
+    "people",
+    "slash",
+    "team",
+    "users"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/users-slash.svg",
+    "duotone": "illustrations/icons/duotone/users-slash.svg"
+   },
+   "category": "people"
+  },
+  {
+   "name": "video",
+   "set": "icons",
+   "kind": "icon",
+   "description": "video",
+   "tags": [
+    "call",
+    "camera",
+    "video"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/video.svg",
+    "duotone": "illustrations/icons/duotone/video.svg"
+   },
+   "category": "devices"
+  },
+  {
+   "name": "video-slash",
+   "set": "icons",
+   "kind": "icon",
+   "description": "video slash",
+   "tags": [
+    "call",
+    "camera",
+    "disabled",
+    "off",
+    "slash",
+    "video"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/video-slash.svg",
+    "duotone": "illustrations/icons/duotone/video-slash.svg"
+   },
+   "category": "devices"
+  },
+  {
+   "name": "x",
+   "set": "icons",
+   "kind": "icon",
+   "description": "x",
+   "tags": [
+    "cancel",
+    "close",
+    "x"
+   ],
+   "size": "48x48",
+   "files": {
+    "regular": "illustrations/icons/regular/x.svg",
+    "duotone": "illustrations/icons/duotone/x.svg"
+   },
+   "category": "symbols"
+  },
+  {
+   "name": "bill",
+   "set": "notion-club",
+   "kind": "illustration",
+   "description": "Worried man surrounded by receipts and cards",
+   "tags": [
+    "bills",
+    "budget",
+    "expenses",
+    "finance",
+    "invoices",
+    "money",
+    "receipts",
+    "stress"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/notion-club/regular/bill.svg"
+   }
+  },
+  {
+   "name": "improve-signup-experience",
+   "set": "notion-club",
+   "kind": "illustration",
+   "description": "Pencil drawing a loop",
+   "tags": [
+    "create",
+    "draw",
+    "edit",
+    "onboarding",
+    "sign",
+    "signature",
+    "signup",
+    "write"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/notion-club/regular/improve-signup-experience.svg"
+   }
+  },
+  {
+   "name": "ranking",
+   "set": "notion-club",
+   "kind": "illustration",
+   "description": "Person holding up a big star",
+   "tags": [
+    "award",
+    "leaderboard",
+    "ranking",
+    "rating",
+    "review",
+    "star",
+    "success",
+    "top",
+    "winner"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/notion-club/regular/ranking.svg"
+   }
+  },
+  {
+   "name": "scale-a-process",
+   "set": "notion-club",
+   "kind": "illustration",
+   "description": "Binders falling like dominoes",
+   "tags": [
+    "chain",
+    "documents",
+    "domino",
+    "effect",
+    "files",
+    "process",
+    "scale"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/notion-club/regular/scale-a-process.svg"
+   }
+  },
+  {
+   "name": "growing",
+   "set": "office-club",
+   "kind": "illustration",
+   "description": "Man climbing steps carrying a giant pencil",
+   "tags": [
+    "career",
+    "climb",
+    "growth",
+    "improvement",
+    "learning",
+    "progress",
+    "steps"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/office-club/regular/growing.svg"
+   }
+  },
+  {
+   "name": "lighthouse",
+   "set": "office-club",
+   "kind": "illustration",
+   "description": "Lighthouse on a rock shining beams",
+   "tags": [
+    "direction",
+    "guidance",
+    "help",
+    "lighthouse",
+    "mission",
+    "strategy",
+    "vision"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/office-club/regular/lighthouse.svg"
+   }
+  },
+  {
+   "name": "puzzle",
+   "set": "office-club",
+   "kind": "illustration",
+   "description": "Two puzzle pieces connecting",
+   "tags": [
+    "fit",
+    "integration",
+    "match",
+    "partnership",
+    "puzzle",
+    "solution",
+    "teamwork"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/office-club/regular/puzzle.svg"
+   }
+  },
+  {
+   "name": "thinking",
+   "set": "office-club",
+   "kind": "illustration",
+   "description": "Woman thinking over small blocks on a table",
+   "tags": [
+    "consider",
+    "decision",
+    "idea",
+    "planning",
+    "problem",
+    "solving",
+    "thinking"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/office-club/regular/thinking.svg"
+   }
+  },
+  {
+   "name": "delivery",
+   "set": "wallpapers",
+   "kind": "wallpaper",
+   "description": "Skateboarder holding up a parcel (phone wallpaper)",
+   "tags": [
+    "courier",
+    "delivery",
+    "fast",
+    "parcel",
+    "skateboard"
+   ],
+   "size": "946x2048",
+   "files": {
+    "regular": "illustrations/wallpapers/delivery.svg"
+   }
+  },
+  {
+   "name": "interview",
+   "set": "wallpapers",
+   "kind": "wallpaper",
+   "description": "Microphone and phone in hands around a table (call background)",
+   "tags": [
+    "interview",
+    "meeting",
+    "podcast",
+    "press",
+    "recording"
+   ],
+   "size": "1942x1000",
+   "files": {
+    "regular": "illustrations/wallpapers/interview.svg"
+   }
+  },
+  {
+   "name": "napping",
+   "set": "wallpapers",
+   "kind": "wallpaper",
+   "description": "Person napping on a chair by a window with books (phone wallpaper)",
+   "tags": [
+    "break",
+    "nap",
+    "relax",
+    "rest",
+    "sleep",
+    "tired"
+   ],
+   "size": "946x2048",
+   "files": {
+    "regular": "illustrations/wallpapers/napping.svg"
+   }
+  },
+  {
+   "name": "plane",
+   "set": "wallpapers",
+   "kind": "wallpaper",
+   "description": "Three passengers at plane windows (phone wallpaper)",
+   "tags": [
+    "flight",
+    "plane",
+    "send",
+    "travel",
+    "trip",
+    "vacation"
+   ],
+   "size": "946x2048",
+   "files": {
+    "regular": "illustrations/wallpapers/plane.svg"
+   }
+  },
+  {
+   "name": "spying",
+   "set": "wallpapers",
+   "kind": "wallpaper",
+   "description": "Two curly-haired people peeking in (phone wallpaper)",
+   "tags": [
+    "curious",
+    "peeking",
+    "sneak",
+    "spying",
+    "watching"
+   ],
+   "size": "946x2048",
+   "files": {
+    "regular": "illustrations/wallpapers/spying.svg"
+   }
+  },
+  {
+   "name": "window-view",
+   "set": "wallpapers",
+   "kind": "wallpaper",
+   "description": "Two windows and a shelf (call background)",
+   "tags": [
+    "background",
+    "calm",
+    "home",
+    "office",
+    "room",
+    "window"
+   ],
+   "size": "1942x1000",
+   "files": {
+    "regular": "illustrations/wallpapers/window-view.svg"
+   }
+  },
+  {
+   "name": "work-efficient",
+   "set": "wallpapers",
+   "kind": "wallpaper",
+   "description": "Rabbit leaping (phone wallpaper)",
+   "tags": [
+    "efficient",
+    "fast",
+    "productivity",
+    "quick",
+    "rabbit",
+    "speed"
+   ],
+   "size": "946x2048",
+   "files": {
+    "regular": "illustrations/wallpapers/work-efficient.svg"
+   }
+  }
+ ]
+}
