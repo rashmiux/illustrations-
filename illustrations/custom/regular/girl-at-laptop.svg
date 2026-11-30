@@ -1,0 +1,58 @@
+<svg width="600" height="500" viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="600" height="500" fill="#F5F5F4"/>
+<g stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<!-- desk -->
+<path d="M326 326V444M486 326V444"/>
+<rect x="296" y="318" width="210" height="8" rx="3" fill="white"/>
+<!-- plant -->
+<path d="M462 286C452 270 446 256 450 244C458 256 464 272 466 286Z" fill="black"/>
+<path d="M470 286C472 268 480 254 492 248C490 264 482 278 474 288Z" fill="black"/>
+<path d="M466 286C462 274 464 262 470 254"/>
+<path d="M456 286H484L480 318H460Z" fill="white"/>
+<!-- laptop -->
+<path d="M372 311L394 222C394 220 396 219 398 219L436 223C438 223 439 225 439 227L424 311Z" fill="black"/>
+<path d="M380 305L399 228L432 231L418 305Z" fill="white"/>
+<path d="M400 244H424M397 254H417M394 264H420"/>
+<path d="M392 290V282M400 290V276M408 290V280"/>
+<rect x="316" y="310" width="112" height="8" rx="3" fill="black"/>
+<!-- chair -->
+<path d="M178 378L172 300C171 288 180 282 192 284L198 378Z" fill="white"/>
+<path d="M182 380L178 446M244 380L248 446"/>
+<rect x="168" y="372" width="86" height="9" rx="4" fill="white"/>
+<!-- legs -->
+<path d="M196 360C194 378 204 386 220 386H292C300 384 302 372 298 362Z" fill="black"/>
+<path d="M280 380L288 436H304L300 378Z" fill="black"/>
+<path d="M284 444C284 436 314 435 316 444Z" fill="white"/>
+<!-- torso -->
+<path d="M196 366C188 330 192 274 228 256C250 250 266 262 272 290C276 318 274 346 268 366Z" fill="white"/>
+<path d="M212 300C214 318 214 336 212 352"/>
+<!-- collar -->
+<path d="M227 240V254C232 258 242 258 247 254V240Z" fill="black"/>
+<!-- hair back -->
+<g fill="black">
+<circle cx="214" cy="190" r="22"/><circle cx="224" cy="170" r="20"/><circle cx="246" cy="164" r="19"/>
+<circle cx="206" cy="214" r="18"/><circle cx="212" cy="236" r="14"/><circle cx="262" cy="174" r="12"/>
+</g>
+<!-- head -->
+<ellipse cx="242" cy="214" rx="25" ry="29" fill="white"/>
+<path d="M224 210C218 208 215 218 219 223C221 225 224 225 225 223" fill="white"/>
+<path d="M220 200C218 180 240 170 260 178C268 182 270 190 266 196C256 190 242 190 232 194C226 197 222 201 220 200Z" fill="black"/>
+<!-- face -->
+<circle cx="246" cy="214" r="6.5"/>
+<circle cx="259" cy="213" r="5.5"/>
+<path d="M252.5 213.5C253.2 212 253.4 212 253.8 213"/>
+<path d="M239.5 213L228 210"/>
+<ellipse cx="247" cy="215" rx="1.6" ry="2.2" fill="black" stroke="none"/>
+<ellipse cx="259.5" cy="214" rx="1.5" ry="2.1" fill="black" stroke="none"/>
+<path d="M263 218C266 222 265 225 261 225"/>
+<path d="M249 234C253 237 257 237 260 234"/>
+<!-- arm to keyboard -->
+<path d="M240 278C258 292 284 300 318 302L320 314C290 316 260 306 236 292" fill="white"/>
+<path d="M316 300C324 296 336 298 338 305C336 312 324 315 318 312Z" fill="white"/>
+<!-- sparks -->
+<path d="M448 214L456 206M452 230H462M444 200L446 190"/>
+<path d="M150 170V182M144 176H156"/>
+<circle cx="362" cy="196" r="3"/>
+<path d="M120 300C130 292 138 306 148 298"/>
+</g>
+</svg>

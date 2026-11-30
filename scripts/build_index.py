@@ -40,6 +40,8 @@ META = {
     "lighthouse": ("Lighthouse on a rock shining beams", "guidance vision direction mission strategy help lighthouse"),
     "puzzle": ("Two puzzle pieces connecting", "puzzle fit solution teamwork integration match partnership"),
     "thinking": ("Woman thinking over small blocks on a table", "thinking planning problem solving idea consider decision"),
+    # custom (drawn with Claude in the same style)
+    "girl-at-laptop": ("Girl with curly hair and glasses at a desk, looking at her laptop screen, plant beside", "laptop computer screen working work desk woman girl focus study remote office typing"),
     # wallpapers
     "delivery": ("Skateboarder holding up a parcel (phone wallpaper)", "delivery parcel skateboard fast courier"),
     "interview": ("Microphone and phone in hands around a table (call background)", "interview podcast meeting recording press"),

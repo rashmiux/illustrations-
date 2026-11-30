@@ -1,6 +1,31 @@
 {
- "count": 224,
+ "count": 225,
  "items": [
+  {
+   "name": "girl-at-laptop",
+   "set": "custom",
+   "kind": "illustration",
+   "description": "Girl with curly hair and glasses at a desk, looking at her laptop screen, plant beside",
+   "tags": [
+    "computer",
+    "desk",
+    "focus",
+    "girl",
+    "laptop",
+    "office",
+    "remote",
+    "screen",
+    "study",
+    "typing",
+    "woman",
+    "work",
+    "working"
+   ],
+   "size": "600x500",
+   "files": {
+    "regular": "illustrations/custom/regular/girl-at-laptop.svg"
+   }
+  },
   {
    "name": "air-delivery",
    "set": "ecommerce",

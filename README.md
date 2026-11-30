@@ -4,7 +4,7 @@ Notion-style, hand-drawn black line illustrations and icons for websites, docs a
 Source: the free sample of the *Notion Club — Notion-Style Illustrations* community pack.
 **Keep this repo private** unless the pack's licence allows redistribution.
 
-**224 drawings · 433 SVG files**
+**225 drawings · 434 SVG files**
 
 | Set | Drawings | Styles | Size |
 |---|---|---|---|
@@ -12,6 +12,7 @@ Source: the free sample of the *Notion Club — Notion-Style Illustrations* comm
 | `ecommerce` | 15 | regular + duotone | 600 × 500 (`buy-domain` 800 × 500) |
 | `notion-club` | 4 | regular | 600 × 500 |
 | `office-club` | 4 | regular | 600 × 500 |
+| `custom` | 1 | regular | 600 × 500 (drawn in-house in the same style) |
 | `wallpapers` | 7 | as supplied (raster inside SVG) | 946 × 2048 phone / 1942 × 1000 call bg |
 
 The pack's full catalogue sheets (incl. the 11 Notion Club and 11 Office Club drawings not
